@@ -1,0 +1,39 @@
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+td{
+    height: 300px;
+    width: 150px;
+    border: 6px solid white;
+}
+
+#one{
+    background: #736372;
+}
+
+#two{
+    background: #903;
+}
+
+#three{
+    background: #564000;
+}
+
+#four{
+    background: #234;
+}
+
+#five{
+    background: #209837;
+}
+
+#six{
+    background: #128;
+}
+
+#seven{
+    background: #874002;
+}
